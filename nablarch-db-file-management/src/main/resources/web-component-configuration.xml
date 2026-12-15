@@ -33,7 +33,7 @@
   <!-- エラーページ設定 -->
   <import file="nablarch/webui/error-page-for-webui.xml" />
 
-  <!-- ファイルパス設置 -->
+  <!-- ファイルパス設定 -->
   <import file="filepath-for-webui.xml" />
 
   <!-- インターセプタの実行順定義 -->
